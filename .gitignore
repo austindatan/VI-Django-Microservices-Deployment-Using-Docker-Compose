@@ -1,0 +1,84 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ================================
+# Virtual Environments
+# ================================
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# ================================
+# Django
+# ================================
+*.log
+*.pot
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+local_settings.py
+
+# ================================
+# Environment Variables
+# ================================
+.env
+.env.*
+!.env.example
+
+# ================================
+# Docker
+# ================================
+# Don't ignore Dockerfiles or docker-compose.yml — those should be tracked
+# But ignore local overrides:
+docker-compose.override.yml
+
+# ================================
+# IDE / Editors
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ================================
+# Distribution / Packaging
+# ================================
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# ================================
+# Testing & Coverage
+# ================================
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ================================
+# Migrations (optional — keep if you want to track schema history)
+# Uncomment the lines below ONLY if you don't want to track migrations
+# ================================
+# */migrations/*.py
+# !*/migrations/__init__.py
